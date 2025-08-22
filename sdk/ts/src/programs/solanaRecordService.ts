@@ -18,7 +18,7 @@ import {
 } from '../errors';
 
 export const SOLANA_RECORD_SERVICE_PROGRAM_ID =
-  'srsUi2TVUUCyGcZdopxJauk8ZBzgAaHHZCVUhm5ifPa' as PublicKey<'srsUi2TVUUCyGcZdopxJauk8ZBzgAaHHZCVUhm5ifPa'>;
+  'srsAwVAQxYzsQNTQ2sLwbj7LyVTrvn6JX8pSGzaubFk' as PublicKey<'srsAwVAQxYzsQNTQ2sLwbj7LyVTrvn6JX8pSGzaubFk'>;
 
 export function createSolanaRecordServiceProgram(): Program {
   return {

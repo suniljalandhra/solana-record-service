@@ -83,7 +83,7 @@ export function updateClassMetadata(
   // Program ID.
   const programId = context.programs.getPublicKey(
     'solanaRecordService',
-    'srsUi2TVUUCyGcZdopxJauk8ZBzgAaHHZCVUhm5ifPa'
+    'srsAwVAQxYzsQNTQ2sLwbj7LyVTrvn6JX8pSGzaubFk'
   );
 
   // Accounts.

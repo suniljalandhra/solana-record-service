@@ -137,7 +137,7 @@ export function getRecordGpaBuilder(
 ) {
   const programId = context.programs.getPublicKey(
     'solanaRecordService',
-    'srsUi2TVUUCyGcZdopxJauk8ZBzgAaHHZCVUhm5ifPa'
+    'srsAwVAQxYzsQNTQ2sLwbj7LyVTrvn6JX8pSGzaubFk'
   );
   return gpaBuilder(context, programId)
     .registerFields<{

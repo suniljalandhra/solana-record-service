@@ -54,7 +54,7 @@ const metadata = definedTypeNode({
 const root = rootNode(
     programNode({
         name: "solana-record-service",
-        publicKey: "srsUi2TVUUCyGcZdopxJauk8ZBzgAaHHZCVUhm5ifPa",
+        publicKey: "srsAwVAQxYzsQNTQ2sLwbj7LyVTrvn6JX8pSGzaubFk",
         version: "1.1.0",
         accounts: [
             accountNode({
